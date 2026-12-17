@@ -1,3 +1,4 @@
+from django.template import Template, Context
 from django.urls import reverse
 from django.conf import settings
 from django.core.mail import send_mail

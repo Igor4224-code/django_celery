@@ -11,6 +11,7 @@ dependencies = [
     "celery-types>=0.26.0",
     "celery[redis]>=5.7.0",
     "django>=6.1.4",
+    "flower>=2.2.0",
     "gevent>=26.9.0",
     "redis>=8.2.1",
 ]
